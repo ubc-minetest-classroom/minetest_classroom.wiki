@@ -4,6 +4,7 @@ Realms can be exported to schematic files using the command `/realmSchematic <ID
 ## Configuration File Properties
 * author
 * name
+* format
 * spawn_pos_x
 * spawn_pos_y
 * spawn_pos_z
