@@ -3,4 +3,4 @@
 3. Check that the UBC Map mod is registering a realm template named "UBC" `/realm schematic list`
 4. Load the UBC realm template `/realm schematic load ubc`
 5. Determine the realm ID of the new UBC realm `/realm list`
-6. Set the new realm as spawn `/realm setspawn [UBC Realm ID]`
+6. Set the new realm as spawn `/realm setspawnrealm [UBC Realm ID]`
