@@ -30,5 +30,17 @@ Firstly, determine and confirm the code of the schematic you'd like to import. T
 
 Next, execute the command `/realm schematic load <code>` where <code> is the code of the schematic you'd like to import.
 
-Finally, you can teleport to the new realm by executing `/realm tp <realmID>` where realm ID is the ID number that the previous command had given you (e.g., 2).
+# Listing all realms
+Sometimes it's useful to know which realms exist and their ID's. To retrieve a list of all realms, execute `/realm list`. The name of each realm is listed on the left, and its ID on the right.
+
+# Teleporting to a realm by command
+To teleport to a realm, you can either execute the command `/realm tp <realmID>` or `/teleport <realmID>`.
+
+**Note:** Both commands require the `teleport` privilege. Please see the introduction if the command says you do not have the required privilege.
+
+# Setting the spawn point of a realm
+The spawn point is the location which players start at when moving into a realm or after dying while in that realm. While standing in a realm, you can execute `/realm setspawn` to change this location to where you are currently standing
+
+
+
  
