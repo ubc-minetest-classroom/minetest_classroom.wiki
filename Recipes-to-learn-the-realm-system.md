@@ -80,15 +80,13 @@ Let's first determine which schematic we will link to the teleporter. Execute th
 
 Next, we will create the teleporter block. Execute `/realm blocks teleporter 1 true true tutorial punchablockschematic`. 
 
-The 1 specifies the quantity of blocks that should be added to your inventory.
+Let's break down what we just executed:
 
-The first true specifies that the resulting realm should be instanced -- meaning that the teleporter should create a new copy of this schematic for each player. 
-
-The second true specifies that the resulting realm should be temporary -- meaning that the realm should delete itself after the player moves to a new realm.
-
-The "tutorial" value is the name of the new realm. It can be anything you'd like other than "spawn". See the section "Creating a teleporter block linked with spawn" for more info.
-
-The "punchablockschematic" value is the schematic that you'd like the teleporter to instantiate in the new realm.
+* The 1 specifies the quantity of blocks that should be added to your inventory.
+* The first true specifies that the resulting realm should be instanced -- meaning that the teleporter should create a new copy of this schematic for each player. 
+* The second true specifies that the resulting realm should be temporary -- meaning that the realm should delete itself after the player moves to a new realm.
+* The "tutorial" value is the name of the new realm. It can be anything you'd like other than "spawn". See the section "Creating a teleporter block linked with spawn" for more info.
+* The "punchablockschematic" value is the schematic that you'd like the teleporter to instantiate in the new realm.
 
 
 
