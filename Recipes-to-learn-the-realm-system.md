@@ -2,7 +2,8 @@
 * Realm: A distinct map where select players and simulations take place.
 * Schematic: A pre-made realm blueprint defining area, node placement, any special functionality, and a spawn location.
 * Spawnrealm: The realm in which new players start.
-
+* Instanced realm: An instanced realm is one that is pre-defined and repeatedly created on-demand players
+* Temporary realm: A temporary realm is one that gets deleted when its owner travels to another realm.
 
 
 # Introduction
@@ -61,6 +62,15 @@ Once a generator and decorator have been chosen, execute `/realm gen <realmID> <
 For example, a simple terrain can be generated with `/realm gen <realmID> v2 v2`.
 
 You can also specify the seed and sea-level that is used when generating the terrain. For example, `/realm gen <realmID> v2 v2 20` or `/realm gen <realmID> v2 v2 20 9999` where 20 is the sea level and 9999 is the seed. 
+
+# Creating teleporter blocks
+The command to create a new teleporter block is: `/realm blocks teleporter <count> (<instanced: true | false> | <realmID>) <temporary: true | false> <realmName> <schematic>`. 
+
+Note that the teleporter block is able to create a new realm if it doesn't exist. 
+
+## Creating a teleporter block linked with spawn
+If the realm name is set to `spawn` when creating a teleporter, it will always link to the most current spawn realm regardless of whether it gets changed. This means that we can create a new teleporter to spawn by executing the following command: `/realm blocks teleporter 1 false false spawn`. 
+
 
 
 
