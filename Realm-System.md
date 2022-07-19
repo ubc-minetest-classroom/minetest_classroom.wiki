@@ -19,10 +19,13 @@ Realms can be exported to schematic files using the command `/realmSchematic <ID
 
 # Realm Privileges
 Privileges can be whitelisted so that they can be assigned to a realm in the `realmPrivilegeWhitelist.conf` file found in the root directory of the world. By default, it looks like the following:
-`
-interact = true
-fly = true
-noclip = true
-fast = true
-give = true
-`
+
+`interact = true`
+
+`fly = true`
+
+`noclip = true`
+
+`fast = true`
+
+`give = true`
