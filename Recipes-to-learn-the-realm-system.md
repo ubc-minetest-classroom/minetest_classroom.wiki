@@ -89,6 +89,15 @@ Let's break down what we just executed:
 * The "tutorial" value is the name of the new realm. It can be anything you'd like other than "spawn". See the section "Creating a teleporter block linked with spawn" for more info.
 * The "punchablockschematic" value is the schematic that you'd like the teleporter to instantiate in the new realm.
 
+# Changing the category of a realm
+It can be useful to tag realms based on their common use. Because of this, the concept of realm categories has been introduced. Each realm can be assigned a category which impacts its visibility, joinability, and soon behavior. Usually this process is automatic if the realm is created through another tool, but there are some cases where it can be useful to assign categories manually.
+
+To start, let's list off all valid categories by executing `/realm categories list`.
+
+Now let's set the category of the realm. To do this, execute the command `/realm category set <realmID> <category>` where <realmID> is the ID of the realm you'd like to categorize, and <category> is the category you'd like to use.
+
+For example, to set the realm with ID 1 to have no tag, execute  `/realm category set 1 default`.
+
 
 
 
