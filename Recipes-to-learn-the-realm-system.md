@@ -1,3 +1,10 @@
+# Definitions
+* Realm: A distinct map where select players and simulations take place.
+* Schematic: A pre-made realm blueprint defining area, node placement, any special functionality, and a spawn location.
+* Spawnrealm: The realm in which new players start.
+
+
+
 # Introduction
 Hello! This step-by-step "recipe" book will help you learn how to configure and use the Minetest Classroom realm system. You can use this resource in two ways. You can either start from the beginning of this page and work your way through each successive tutorial, or, if you already what you'd like to do, you can follow that section.
 
@@ -8,11 +15,6 @@ To get started, let's first look at all available commands.
 To see all commands available on the server, execute the command `/help`.
 
 To see all available realm sub-commands, execute the command `/realm help`. To see parameters for any realm sub-command, execute the command `/realm help <sub-command>`.
-
-# Definitions
-* Realm: A distinct map where select players and simulations take place.
-* Schematic: A pre-made realm blueprint defining area, node placement, any special functionality, and a spawn location.
-* Spawnrealm: The realm in which new players start.
 
 # Creating a new realm
 To create a new realm, you can either use the controller for teachers, new command, or load a pre-defined realm. We will cover all three in this section.
