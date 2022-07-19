@@ -16,3 +16,13 @@ Realms can be exported to schematic files using the command `/realmSchematic <ID
 * teleport_out_function_name: (Optional; If set, this function under the above table will be called when players teleport into the realm, with the following parameters: (Realm, player) )
 * realm_create_function_name : (Optional; If set, this function under the above table will be called when the realm is created, with the following parameter: (Realm) )
 * realm_delete_function_name: (Optional; If set, this function under the above table will be called when the realm is deleted, with the following parameter: (Realm) )
+
+# Realm Privileges
+Privileges can be whitelisted so that they can be assigned to a realm in the `realmPrivilegeWhitelist.conf` file found in the root directory of the world. By default, it looks like the following:
+`
+interact = true
+fly = true
+noclip = true
+fast = true
+give = true
+`
