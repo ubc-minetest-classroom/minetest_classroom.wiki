@@ -10,8 +10,9 @@ To see all commands available on the server, execute the command `/help`.
 To see all available realm sub-commands, execute the command `/realm help`. To see parameters for any realm sub-command, execute the command `/realm help <sub-command>`.
 
 # Definitions
-* Realm: a distinct map where select players and simulations take place
-* Schematic: A pre-made realm blueprint defining area, node placement, any special functionality, and a spawn location.  
+* Realm: A distinct map where select players and simulations take place.
+* Schematic: A pre-made realm blueprint defining area, node placement, any special functionality, and a spawn location.
+* Spawnrealm: The realm in which new players start.
 
 # Creating a new realm
 To create a new realm, you can either use the controller for teachers, new command, or load a pre-defined realm. We will cover all three in this section.
@@ -39,7 +40,12 @@ To teleport to a realm, you can either execute the command `/realm tp <realmID>`
 **Note:** Both commands require the `teleport` privilege. Please see the introduction if the command says you do not have the required privilege.
 
 # Setting the spawn point of a realm
-The spawn point is the location which players start at when moving into a realm or after dying while in that realm. While standing in a realm, you can execute `/realm setspawn` to change this location to where you are currently standing
+The spawn point is the location which players start at when moving into a realm or after dying while in that realm. While standing in a realm, you can execute `/realm setspawn` to change the spawnpoint to where you are currently standing
+
+# Setting the spawn realm
+**NOTE:** This should only be changed by/with permission from the server administrator. 
+
+To change the main hub where players start, you can execute the command `/realm setspawnrealm <realmID>`, where realmID is the ID of the new spawnrealm. 
 
 
 
