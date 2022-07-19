@@ -64,12 +64,37 @@ For example, a simple terrain can be generated with `/realm gen <realmID> v2 v2`
 You can also specify the seed and sea-level that is used when generating the terrain. For example, `/realm gen <realmID> v2 v2 20` or `/realm gen <realmID> v2 v2 20 9999` where 20 is the sea level and 9999 is the seed. 
 
 # Creating teleporter blocks
-The command to create a new teleporter block is: `/realm blocks teleporter <count> (<instanced: true | false> | <realmID>) <temporary: true | false> <realmName> <schematic>`. 
+The command to create a new teleporter block is: `/realm blocks teleporter <count> (<instanced: true | false> | <realmID>) <temporary: true | false> <realmName> <schematic>`. The new block will be added to your inventory and can then be placed wherever you'd like.
 
-Note that the teleporter block is able to create a new realm if it doesn't exist. 
+**Note** A useful feature of the teleporter block is that it can be configured to create a new realm if it doesn't exist. 
 
 ## Creating a teleporter block linked with spawn
 If the realm name is set to `spawn` when creating a teleporter, it will always link to the most current spawn realm regardless of whether it gets changed. This means that we can create a new teleporter to spawn by executing the following command: `/realm blocks teleporter 1 false false spawn`. 
+
+## Creating a teleporter block linked with temporary, instanced copies of a schematic (E.g., tutorials).
+It can be useful to reset tutorials after a player completes it. Likewise, tutorials often require the realm to be in the same initial state each time that it is started.
+
+To meet these two requirements, instanced and temporary modifiers were created for realms. They can be applied to realms that the teleporter create under the instanced and temporary parameters.
+
+Let's first determine which schematic we will link to the teleporter. Execute the `/realm schematic list` command to get a list of registered schematics. For this recipe, I have chosen to use the `punchablockschematic` key as it defines custom tutorial behavior.
+
+Next, we will create the teleporter block. Execute `/realm blocks teleporter 1 true true tutorial punchablockschematic`. 
+
+The 1 specifies the quantity of blocks that should be added to your inventory.
+
+The first true specifies that the resulting realm should be instanced -- meaning that the teleporter should create a new copy of this schematic for each player. 
+
+The second true specifies that the resulting realm should be temporary -- meaning that the realm should delete itself after the player moves to a new realm.
+
+The "tutorial" value is the name of the new realm. It can be anything you'd like other than "spawn". See the section "Creating a teleporter block linked with spawn" for more info.
+
+The "punchablockschematic" value is the schematic that you'd like the teleporter to instantiate in the new realm.
+
+
+
+
+
+
 
 
 
