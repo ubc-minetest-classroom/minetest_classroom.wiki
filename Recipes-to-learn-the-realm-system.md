@@ -1,9 +1,10 @@
 # Definitions
 * Realm: A distinct map where select players and simulations take place.
 * Schematic: A pre-made realm blueprint defining area, node placement, any special functionality, and a spawn location.
-* Spawnrealm: The realm in which new players start.
+* Spawn-realm: The realm in which new players start.
 * Instanced realm: An instanced realm is one that is pre-defined and repeatedly created on-demand players
 * Temporary realm: A temporary realm is one that gets deleted when its owner travels to another realm.
+* Realm Category: A tag that can be assigned to a realm to limit the ability for players to view and/or join the realm and to describe how it is to be used. 
 
 
 # Introduction
