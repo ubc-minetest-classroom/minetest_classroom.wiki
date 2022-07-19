@@ -60,6 +60,7 @@ Once a generator and decorator have been chosen, execute `/realm gen <realmID> <
 
 For example, a simple terrain can be generated with `/realm gen <realmID> v2 v2`.
 
+You can also specify the seed and sea-level that is used when generating the terrain. For example, `/realm gen <realmID> v2 v2 20` or `/realm gen <realmID> v2 v2 20 9999` where 20 is the sea level and 9999 is the seed. 
 
 
 
