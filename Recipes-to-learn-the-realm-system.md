@@ -98,19 +98,15 @@ To start, let's list off all valid categories by executing `/realm categories li
 
 Now let's set the category of the realm. To do this, execute the command `/realm category set <realmID> <category>` where <realmID> is the ID of the realm you'd like to categorize, and <category> is the category you'd like to use.
 
-For example, to set the realm with ID 1 to have no tag, execute  `/realm category set 1 default`.
+For example, to set the realm with ID 1 to have no category, execute  `/realm category set 1 default`.
 
+# Realm Privileges
+The actions that players can make are based on a system called privilege. For example, players can only fly if they have the 'fly' privilege, sprint if they have the 'fast' privilege, or perform administrative tasks if they have the 'teacher' privilege.
 
+Privileges can be attached to realms. These are called realm privileges.  When a player moves into a realm, they will be granted any realm privileges assigned to a realm, if they don't already have it, for the duration that they are in that realm.
 
+To attach a privilege to a realm, we can execute the command `/realm privs grant <realmID> <Priv>`; To remove a privilege to a realm, we can execute the command `/realm privs revoke <realmID> <Priv>`. For both commands, <realmID> is the ID of the realm that you want to add the privilege and <Priv> is the priviledge.
 
+To see all the privileges that have been added to a realm, we can execute `/realm privs list <realmID>`.
 
-
-
-
-
-
-
-
-
-
- 
+**Note:** As a security precaution, you are only able to assign privileges to a realm that you hold. Likewise, not all privileges are available to be added as a realm privilege. If you are trying to add a privilege that is not on the whitelist, but should be on the whitelist, please speak to a server administrator to have it added to the `realmPrivilegeWhitelist.conf` file in the world folder.
