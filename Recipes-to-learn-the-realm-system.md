@@ -10,7 +10,9 @@
 # Introduction
 Hello! This step-by-step "recipe" book will help you learn how to configure and use the Minetest Classroom realm system. You can use this resource in two ways. You can either start from the beginning of this page and work your way through each successive tutorial, or, if you already what you'd like to do, you can follow that section.
 
-Most commands in the realm system require the 'teacher' privilege (among others). If you do not have the required privilege for a command, it will outline which privilege you are missing. If you are playing on an online server, please ask an appropriate server administrator to help you with this. If you are playing single player, you should execute the command `grantme teacher` and `grantme teleport` or `grantme all`
+Commands are executed by typing and sending them into the chat box. Most commands start with a forward slash to differentiate them from regular messages. 
+
+Most commands in the realm system require the 'teacher' privilege (among others). If you do not have the required privilege for a command, it will outline which privilege you are missing. If you are playing on an online server, please ask an appropriate server administrator to help you with this. If you are playing single player, you should execute the command `/grantme teacher` and `/grantme teleport` or `/grantme all`
 
 # List available realm commands
 To get started, let's first look at all available commands. 
