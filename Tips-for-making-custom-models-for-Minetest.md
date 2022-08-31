@@ -1,0 +1,24 @@
+- Making custom models
+    - Any program for modelling works as long as you can export the model as an OBJ file.
+    - For textures on the model, use the UV editor on the model program. Though when making a model with more than one texture, Blender provides the export option that supports the texture group for Minetest. 
+        - The max texture that loads in Minetest is 6.  
+    - When it comes to checking the size or placement of the model. 
+        - On Blender, a cube with 1x1x1 meter dimensions is the same block size on Minetest. Along with the location of 0 on all X, Y, and Z is essentially the same placement as a block in the Minetest world. So placing a 1x1x1 cube as a reference for sizing and location would be helpful starting off. 
+    - Check the vertices of the model as you go, especially when making complex models. Depending on the program you are using, there are options that show the vertices of the model that will help. The max vertices Minetest can render is 65536. 
+        - There are instances where Minetest would not render the model even though the vertices count is below the limit. This indicates the model is too complex. 
+        - Solution to this is either to clean up the model or further decrease the vertices count. There are options on 3D programs that would decrease the vertices without changing the model shape. For instance
+            - Blender: Decimate modifier
+            - Maya: Reduce tool
+- When exporting models for Minetest
+    - Minetest uses OBJ files, so exporting your models as OBJ would work. 
+    - Though if your model requires multiple textures, you may need to export the file to Blender to use these textures. 
+    - To do so:
+        - If you built the model on another program (other than Blender) export the model as aN OBJ File (or any other file Blender imports) and import it to blender.
+        - On Blender, place the texture onto the models as needed.
+        - When using multiple textures, the order in which you list the texture is the same order when you code the model. Therefore keep that in mind when listing the textures on the script so that it forms the proper model. 
+        - When exporting the completed model, export as an OBJ file and do the following on the option/side window.
+            - Select: 
+                - OBJ Objects
+                - Material groups
+            - Deselect 
+                - write materials
