@@ -9,16 +9,30 @@ Minetest Classroom uses a number of formspec templates and common element styles
 The functions in [`mc_core/gui.lua`](https://github.com/ubc-minetest-classroom/minetest_classroom/blob/main/mods/mc_core/gui.lua) can be used to generate formspec templates, which are valid empty formspecs that can be used as desired. Minetest Classroom uses these to create formspecs with custom backgrounds for stylistic purposes.  
 See [`mc_core/README.md`](https://github.com/ubc-minetest-classroom/minetest_classroom/blob/main/mods/mc_core/README.md#gui-templates-guilua) for more detailed documentation on all of the available formspec templates.
 
-`mc_core.draw_book_fs(width, height, options)`
+### `mc_core.draw_book_fs(width, height, options)`
 
 - Notebook formspec: used for the teacher controller, student notebook, and tutorial book
 - Contains 2 side-by-side `width/2` × `height` content areas, separated by an optional page divider
 - Recommended size: `16.6` × `10.4`
 
-`mc_core.draw_note_fs(width, height, options)`
+```lua
+-- blank notebook formspec
+mc_core.draw_book_fs(16.6, 10.4, {divider = "#969696"})
+```
+
+<img src="https://github.com/ubc-minetest-classroom/minetest_classroom/assets/40923337/c9d2563d-b890-435f-b4fd-c7c19feb0749" alt="A blank, 16.6 by 10.4 notebook formspec with a visible divider" width="536" height="357">
+
+### `mc_core.draw_note_fs(width, height, options)`
 
 - Sticky note formspec: used for popups in the teacher controller
 - Contains one `width` × `height` content area
+
+```lua
+-- blank sticky note formspec
+mc_core.draw_note_fs(6, 5)
+```
+
+<img src="https://github.com/ubc-minetest-classroom/minetest_classroom/assets/40923337/03e49f3e-098c-4ddc-80e6-345aefaee70d" alt="A blank, 6 by 5 sticky note formspec" width="180" height="150">
 
 ## Spacing
 
@@ -91,11 +105,11 @@ mc_core.col = {
 }
 ```
 
-<img src="https://github.com/ubc-minetest-classroom/minetest_classroom/assets/40923337/c83db277-031b-4518-ac0d-132def294d40" alt="Colour swatches for the colours in mc_teacher.col.b, in order from top to bottom" width="63" height="343"> <img src="https://github.com/ubc-minetest-classroom/minetest_classroom/assets/40923337/731864b3-bf66-47b7-af40-fda6484868f1" alt="Colour swatches for the colours in mc_teacher.col.t, in order from top to bottom" width="388" height="350">
+<img src="https://github.com/ubc-minetest-classroom/minetest_classroom/assets/40923337/83c8b58a-018a-4ebc-a7f4-0d02df1f68f7" alt="Colour swatches for the colours in mc_teacher.col.b, in order from top to bottom" width="165" height="340"> <img src="https://github.com/ubc-minetest-classroom/minetest_classroom/assets/40923337/1b35757e-c0e2-4da2-b3aa-560356aaeb8d" alt="Colour swatches for the colours in mc_teacher.col.t, in order from top to bottom" width="485" height="340">
 
 # Creating a GUI page
 
-There's a lot that goes into creating a GUI page! Here's a step-by-step process to guide you through the process of adding a new GUI page to Minetest Classroom!
+There's a lot that goes into creating a GUI page! Here's a step-by-step process to guide you through the process of adding a new GUI page to Minetest Classroom.
 
 ## Step 1: Design a basic layout
 
@@ -193,7 +207,7 @@ Otherwise, add this formspec to a function as you would any other.
     end
     ```
 
-## Step 3: Add functionality
+## Step 3: Make it functional
 
 Once the formspec has been added to the GUI, start adding functionality in the appropriate file. If you're integrating this formspec into Minetest Classroom directly, this should either be `callbacks.lua` or `init.lua`.
 
@@ -216,4 +230,4 @@ If you added a new page for an existing tabbed formspec, find the appropriate ca
     end)
     ```
 
-Once you've implemented (and tested) your formspec's functionality, you should now have a finished formspec (or formspec tab)!
+Once you've implemented (and tested) your formspec's functionality, you should have a finished formspec (or formspec tab)!
