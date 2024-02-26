@@ -1,12 +1,12 @@
-* `realm help`
-* `realm tp [ID]`
-* `realm info [ID]`
-* `realm new [realm name]`
-* `realm schematic [list | save (ID) | load (schematic ID)]`
-* `realm setspawnrealm [ID]`
-* `realm delete [ID]`
-* `realm walls [ID]`
-* `realm list`
-* `realm define [name] [pos1X] [pos1Y] [pos1Z] [pos2X] [pos2Y] [pos2Z]`
-* `realm cleanup`
-* `realm setspawn`
+* `classroom help`
+* `classroom tp [ID]`
+* `classroom info [ID]`
+* `classroom new [realm name]`
+* `classroom schematic [list | save (ID) | load (schematic ID)]`
+* `classroom setspawnrealm [ID]`
+* `classroom delete [ID]`
+* `classroom walls [ID]`
+* `classroom list`
+* `classroom define [name] [pos1X] [pos1Y] [pos1Z] [pos2X] [pos2Y] [pos2Z]`
+* `classroom cleanup`
+* `classroom setspawn`
