@@ -1,25 +1,113 @@
+The following chat commands provide some limited information and functionality, which is primarily intended for debugging. Most of the features listed below are also directly implemented in the the Teacher Controller tool.
+
 `classroom help`
 
-*  Lists registered sub-commands shown below.
+*  What it does: Lists registered classroom sub-commands shown below.
+*  How to use it: `\classroom help`
 
-`classroom tp [ID]`
+`classroom new <name> [<sizeX>] [<sizeY>] [<sizeZ>]`
 
-`classroom info [ID]`
+*  What it does: Creates a new classroom with the given dimensions. If dimensions are not supplied or they are smaller than 80, then the default of sizeX=80, sizeY=80, and sizeZ=80 will be used. When the classroom is created, a unique classroom ID is assigned and returned in the chat that can be used with other classroom sub-commands.
+*  How to use it: `\classroom new myclassroom 100 100 100`
 
-`classroom new [realm name]`
+`classroom delete <classroomID>`
 
-`classroom schematic [list | save (ID) | load (schematic ID)]`
-
-`classroom setspawnrealm [ID]`
-
-`classroom delete [ID]`
-
-`classroom walls [ID]`
+*  What it does: Deletes the metadata table for the given classroom ID and removes all nodes and associated node metadata and entities registered with the given classroom ID. The spawn classroom cannot be deleted, but it can be modified.
+*  How to use it: `\classroom delete 2`
 
 `classroom list`
 
+*  What it does: Lists all classroom names and IDs that are currently registered and prints them in the chat. 
+*  How to use it: `\classroom list`
+
+`classroom tp <classroomID>`
+
+*  What it does: Teleports the player to the spawn location in the given classroom ID. If the classroom is not joinable, then the player will receive an error.
+*  How to use it: `\classroom tp 2`
+
+`classroom setspawnclassroom <classroomID>`
+
+*  What it does: Sets the given classroom ID as the default spawn classroom where players will be placed when they join the server for the first time. The spawn classroom cannot be deleted, but it can be modified. All players always have access to the spawn classroom.
+*  How to use it: `\classroom setspawnclassroom 2`
+
+`classroom setspawn`
+
+*  What it does: Sets the player's current position as the spawn location for the classroom that the player is currently in. Note that you can also change the spawn location of the spawn classroom (see above). There is only one spawn classroom, but all classrooms have a spawn location that can be modified by this sub-command. The spawn location is updated only for the classroom that the player is currently in.
+*  How to use it: `\classroom setspawn`
+
+`classroom category (set <classroomID> <category>) | (list)`
+
+*  What it does: Either sets 
+*  How to use it: `\classroom list` or `\classroom set 2 instanced`
+
+*  What it does:
+*  How to use it: 
+
+*  What it does:
+*  How to use it: 
+
+*  What it does:
+*  How to use it: 
+
+
+
+
+
+`classroom delete <classroomID>`
+
+`classroom setspawn`
+
+*  What it does: 
+*  Example use: 
+
+
+`classroom tp [ID]`
+
+*  What it does: 
+*  Example use: 
+
+`classroom info [ID]`
+
+*  What it does: 
+*  Example use: 
+
+`classroom new [realm name]`
+
+
+*  What it does: 
+*  Example use: 
+
+`classroom schematic [list | save (ID) | load (schematic ID)]`
+
+*  What it does: 
+*  Example use: 
+
+`classroom setspawnrealm [ID]`
+
+*  What it does: 
+*  Example use: 
+
+`classroom delete [ID]`
+
+*  What it does: 
+*  Example use: 
+
+`classroom walls [ID]`
+
+*  What it does: 
+*  Example use: 
+
+`classroom list`
+
+*  What it does: 
+*  Example use: 
+
 `classroom define [name] [pos1X] [pos1Y] [pos1Z] [pos2X] [pos2Y] [pos2Z]`
+
+*  What it does: 
+*  Example use: 
 
 `classroom cleanup`
 
-`classroom setspawn`
+*  What it does: 
+*  Example use: 
