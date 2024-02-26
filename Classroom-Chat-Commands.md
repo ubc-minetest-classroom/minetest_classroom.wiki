@@ -1,4 +1,5 @@
 * `classroom help`
+* *  Lists registered sub-commands shown below.
 * `classroom tp [ID]`
 * `classroom info [ID]`
 * `classroom new [realm name]`
