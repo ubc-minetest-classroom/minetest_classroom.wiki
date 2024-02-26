@@ -49,24 +49,40 @@ The following chat commands provide some limited information and functionality, 
 
 ### `classroom category (set <classroomID> <category>) | (list)`
 
-*  **What it does:** Either sets the classroom ID to the given category string or lists the valid category strings that classrooms can be set to. The classroom category is part of the classroom metadata table that controls who can view and join the classroom from the Teacher Controller and Student Notebook tools. The following are the valid category strings: `spawn`, `classroom`, `instanced`, and `default`. The spawn classroom is the only classroom that is defined with the `spawn` category. The `classroom` category is used to limit which players can join the classroom. The `instanced` category creates a private classroom that only the player and any registered teachers may view and join. The `default` category exposes a classroom to all players on the server and allows anyone to join. If you want all players to be able to view 
+*  **What it does:** Either sets the classroom ID to the given category string or lists the valid category strings that classrooms can be set to. The classroom category is part of the classroom metadata table that controls who can view and join the classroom from the Teacher Controller and Student Notebook tools. Note that teacher players can always join all classrooms, so these categories mostly control how other players can interact with the classrooms. The following are the valid category strings: `spawn`, `restricted`, `private`, and `classroom`. The spawn classroom is the only classroom that is defined with the `spawn` category. The `restricted` category is used to limit which players can view and join the classroom. The `private` category creates a private classroom that only the player and any registered teachers may view and join. The `open` category exposes a classroom to all players on the server and allows anyone to view and join it (this is the default). When a classroom is created or modified with the `restricted` category, an empty whitelist is created for the classroom. Initially, the whitelist only allows teacher players to join the classroom. Players can be added to the whitelist for a `restricted` classroom, but only after they have joined the server and the update must be done manually. Once a player is added to the whitelist, the restricted classroom will appear in their list of available classrooms to join.
 
-*  **How to use it:** `\classroom list` or `\classroom set 2 instanced`
+*  **How to use it:** `\classroom list` or `\classroom set 2 private`
 
-*  **What it does:** 
-*  **How to use it:** 
-
-*  **What it does:** 
-*  **How to use it:** 
+### 
 
 *  **What it does:** 
+
 *  **How to use it:** 
 
-*  **What it does:** 
-*  **How to use it:** 
+### 
 
 *  **What it does:** 
+
 *  **How to use it:** 
+
+### 
+
+*  **What it does:** 
+
+*  **How to use it:** 
+
+### 
+
+*  **What it does:** 
+
+*  **How to use it:** 
+
+### 
+
+*  **What it does:** 
+
+*  **How to use it:** 
+
 
 `classroom delete <classroomID>`
 
