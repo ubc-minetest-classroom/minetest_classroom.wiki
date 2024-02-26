@@ -1,4 +1,9 @@
-The following chat commands provide some limited information and functionality, which is primarily intended for debugging. Most of the features listed below are also directly implemented in the the Teacher Controller tool.
+The following chat commands provide some limited information and functionality, which is primarily intended for debugging. Most of the features listed below are also directly implemented in the the Teacher Controller tool. 
+
+Key:
+* <> indicates required parameter
+* [] indicates optional parameter
+* () | () indicates alternate useages
 
 ### `classroom help`
 
