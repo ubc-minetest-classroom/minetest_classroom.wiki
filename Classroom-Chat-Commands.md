@@ -1,9 +1,9 @@
 The following chat commands provide some limited information and functionality, which is primarily intended for debugging. Most of the features listed below are also directly implemented in the the Teacher Controller tool. 
 
 Key:
-* <something> indicates required parameter
-* [something] indicates optional parameter
-* (something1) | (something2) indicates alternate useages
+* <> indicates required parameter
+* [] indicates optional parameter
+* () | () indicates alternate useages
 
 ### `classroom help`
 
@@ -42,8 +42,8 @@ Key:
 
 ### `classroom category (set <classroomID> <category>) | (list)`
 
-*  What it does: Either sets 
-*  How to use it: `\classroom list` or `\classroom set 2 instanced`
+*  **What it does:** Either sets the classroom ID to the given category string or lists the valid category strings that classrooms can be set to. The classroom category is part of the classroom metadata table that controls who can view and join the classroom from the Teacher Controller and Student Notebook tools. The following are the valid category strings: `spawn`, `classroom`, `instanced`, and `default`. By definition, the spawn classroom is the only classroom that is defined with the `spawn` category. 
+*  **How to use it:** `\classroom list` or `\classroom set 2 instanced`
 
 *  What it does:
 *  How to use it: 
