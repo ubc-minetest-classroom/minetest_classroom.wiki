@@ -2,7 +2,7 @@ The following chat commands provide some limited information and functionality, 
 
 Key:
 * < > indicates required parameter
-* [ ] indicates optional parameter
+* [] indicates optional parameter
 * ( ) | ( ) indicates alternate useages
 
 ### `classroom help`
