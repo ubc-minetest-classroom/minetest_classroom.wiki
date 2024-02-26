@@ -1,11 +1,11 @@
 The following chat commands provide some limited information and functionality, which is primarily intended for debugging. Most of the features listed below are also directly implemented in the the Teacher Controller tool.
 
-`classroom help`
+### `classroom help`
 
 *  What it does: Lists registered classroom sub-commands shown below.
 *  How to use it: `\classroom help`
 
-`classroom new <name> [<sizeX>] [<sizeY>] [<sizeZ>]`
+### `classroom new <name> [<sizeX>] [<sizeY>] [<sizeZ>]`
 
 *  What it does: Creates a new classroom with the given dimensions. If dimensions are not supplied or they are smaller than 80, then the default of sizeX=80, sizeY=80, and sizeZ=80 will be used. When the classroom is created, a unique classroom ID is assigned and returned in the chat that can be used with other classroom sub-commands.
 *  How to use it: `\classroom new myclassroom 100 100 100`
