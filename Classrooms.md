@@ -1,0 +1,62 @@
+## Classrooms
+
+A classroom is a virtual world that players can join in Minetest Classroom. Classrooms contain players, entities, and nodes, which are further described by privileges and other metadata. When a player joins a Minetest Classroom server for the first time, they are placed into the spawn classroom. If there are other classrooms available, then they will appear in Student Notebook tool and the player can teleport to those other classrooms. Teachers can create and edit classrooms through the Teacher Controller tool. 
+
+## Creating a Classroom
+
+From the Teacher Controller tool, navigate to the "Classrooms" tab at the top or click the "Classrooms" button on the right.
+
+![image](https://github.com/ubc-minetest-classroom/minetest_classroom/assets/61996662/73525a14-13ed-4122-bece-652d9074c038)
+
+On the left panel, you will find all of the available classrooms and you have options to teleport, edit, or hide the classroom selected in green. On the right panel, you will see options for creating a new classroom. There are different modes for creating classrooms, which will expose different menu options. 
+
+### Classroom Types
+
+`Classroom` is the default classroom type, which is a classroom that is publicly available for any player to join. When you create a classroom with the type `classroom`, all players on the server will be able to see the classroom and join it from the Student Notebook tool.
+
+`Spawn` is a special type of classroom that defines the default classroom that a player joins when they first join the server. The spawn classroom is also the fall-back classroom that a player is moved to in case there is an error or in case the classroom that the player is currently in is moved, hidden or deleted by a teacher. A default spawn classroom is already created when you first start the Minetest Classroom game. When you create a classroom with the type `spawn`, the previous classroom that was defined as the spawn will be turned into a regular classroom of type `classroom`. The game always requires a spawn classroom to be defined and only one spawn classroom can be defined at any given time.
+
+`Private` is a classroom type that is not publicly available. Student players will not see private classrooms or join them, however, all other teacher players can see all private classrooms and join them. Private classrooms can be used to test or create draft worlds that you do not want students to view.
+
+### Ground
+
+There are several modes for creating the type of ground that you want in the classroom. 
+
+`Flat` will create a flat ground. With this option, you can also choose the textures for the nodes that you want to appear on the surface and also below the surface. Note that all nodes that are registered at the time the game was started are made available in the lists. The registered nodes are organized alphabetically by mod name. When you select a node from either list, a preview of the texture will appear to the right. The default node for the surface is `deafult:dirt_with_grass` and the default node for the fill is `default:dirt`.
+
+![image](https://github.com/ubc-minetest-classroom/minetest_classroom/assets/61996662/5dd0c184-97ed-4b2c-918d-2fd1cd51ef44)
+
+You can also specify a fill depth. A fill depth of 0 will result in only the surface node texture being placed, the fill node texture is ignored. If you want a completely empty classroom, you can choose a fill depth of 0 and set the surface node texture to `air`.
+
+![image](https://github.com/ubc-minetest-classroom/minetest_classroom/assets/61996662/e0533f32-e14d-4982-a05b-bc917c829f01)
+
+### Decorator
+
+Decorators provide options for programmatically placing nodes above the ground surface.
+
+`None` will result in placing nothing above the ground surface. With this option, you will get a classroom that only has the ground surface and fill that you defined earlier. 
+
+![image](https://github.com/ubc-minetest-classroom/minetest_classroom/assets/61996662/40004b4c-cd67-408a-b7b4-2e4b4aa525c8)
+
+`OpenStreetMap` will retrieve data from the crowd-sourced OpenStreetMap web site and place those features on top of your ground source. This method provides a simple option for creating a digital twin using real-world geographic data. You need to specify a real geographic bounding extent using latitude and longitude for the area that you want to map. A default bounding extent representing the Forest Sciences Centre at the University of British Columbia are displayed, which you can use to test with. Once you have entered the coordinates for your area of interest, click the `Fetch OSM Data` and wait a moment.
+
+![image](https://github.com/ubc-minetest-classroom/minetest_classroom/assets/61996662/9e56c011-42d7-4aaa-b934-ea423916a928)
+
+Depending on the size of the area and the density of features mapped, it could take a few seconds or minutes for the request to complete. Please be patient for a moment, then try scrolling down. If the request was successful, you will see a summary of how many features were returned within the bounding extent.
+
+![image](https://github.com/ubc-minetest-classroom/minetest_classroom/assets/61996662/cab524e3-f1ec-4e13-925a-ff4267f46e30)
+
+When using the `OpenStreetMap` decorator, any previously defined dimensions for the classroom are discarded/ignored and new dimensions are calculated to fit the requested area and you are shown the new dimensions of the classroom required to hold the features in your area of interest. In the example above, the requested classroom size is automatically adjusted to `{x=206, y=160, z=165}`. Internal calculations are performed in order to convert 3D coordinates of latitude/longitude into 2D map coordinates using the Universal Transverse Mercator projection, so that the data can be viewed in Minetest.
+
+With data in hand, you can now define the types of Minetest nodes that will be used to represent the OpenStreetMap [nodes](https://wiki.openstreetmap.org/wiki/Node) and [ways](https://wiki.openstreetmap.org/wiki/Way) in your classroom. OpenStreetMap nodes and ways are both described by [tags](https://wiki.openstreetmap.org/wiki/Tags), which vary greatly across regions in terms of availability, completeness, and reliability. The tags that are listed are the tags that are available from the data that you retrieved and may vary from what is shown in the example below.
+
+![image](https://github.com/ubc-minetest-classroom/minetest_classroom/assets/61996662/884d359e-11ef-4abc-befa-595e4596f84c)
+
+Once you have selected a tag, a preview of the default texture will be shown to the right. Some tags are very commonly used and therefore have a default texture, such as the tree shown above. Other tags may be less common and not have a texture, so a default texture is used to show them. You can click on the image preview to expand a complete list of available textures and change it to any node that is registered in the game. 
+
+![image](https://github.com/ubc-minetest-classroom/minetest_classroom/assets/61996662/1430743b-2a43-4230-a8ae-0562d73ceb44)
+
+In addition to selecting the node texture that you want to use for a given tag value, you can also extrude the texture (repeat the texture vertically) to some height above the ground. A height above ground of 0 will place the node at ground level. A height above ground of 5 will place the node texture at heights 0, 1, 2, 3, 4, and 5 above the ground. 
+
+## Editing a Classroom
+
