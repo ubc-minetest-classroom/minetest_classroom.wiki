@@ -1,4 +1,6 @@
-## Classrooms
+![image](https://github.com/ubc-minetest-classroom/minetest_classroom/assets/61996662/e01d143e-588b-4486-9717-5bb017a58108)
+
+## What is a classroom?
 
 A classroom is a virtual world that players can join in Minetest Classroom. Classrooms contain players, entities, and nodes, which are further described by privileges and other metadata. When a player joins a Minetest Classroom server for the first time, they are placed into the spawn classroom. If there are other classrooms available, then they will appear in Student Notebook tool and the player can teleport to those other classrooms. Teachers can create and edit classrooms through the Teacher Controller tool. 
 
