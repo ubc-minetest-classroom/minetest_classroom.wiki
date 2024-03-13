@@ -61,10 +61,10 @@ Schematics also have a configuration file (.conf) with the same basename that co
 ```
 schematic_size_y = 250
 schematic_size_x = 514
+schematic_size_z = 514
 spawn_pos_z = 256.5
 spawn_pos_y = 2
 spawn_pos_x = 256.5
-schematic_size_z = 514
 name = mkrf_rgb
 format = old
 author = singleplayer
@@ -102,6 +102,3 @@ Once you have selected a tag, a preview of the default texture will be shown to 
 ![image](https://github.com/ubc-minetest-classroom/minetest_classroom/assets/61996662/2aad4d88-642e-4ce0-af71-86351b243d56)
 
 In addition to selecting the node texture that you want to use for a given tag value, you can also extrude the texture (repeat the texture vertically) to some height above the ground. A height above ground of 0 will place the node at ground level. A height above ground of 5 will place the node texture at heights 0, 1, 2, 3, 4, and 5 above the ground. 
-
-## Editing a Classroom
-
