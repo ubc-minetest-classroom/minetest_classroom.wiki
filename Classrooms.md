@@ -54,7 +54,7 @@ With data in hand, you can now define the types of Minetest nodes that will be u
 
 Once you have selected a tag, a preview of the default texture will be shown to the right. Some tags are very commonly used and therefore have a default texture, such as the tree shown above. Other tags may be less common and not have a texture, so a default texture is used to show them. You can click on the image preview to expand a complete list of available textures and change it to any node that is registered in the game. 
 
-![image](https://github.com/ubc-minetest-classroom/minetest_classroom/assets/61996662/1430743b-2a43-4230-a8ae-0562d73ceb44)
+![image](https://github.com/ubc-minetest-classroom/minetest_classroom/assets/61996662/2aad4d88-642e-4ce0-af71-86351b243d56)
 
 In addition to selecting the node texture that you want to use for a given tag value, you can also extrude the texture (repeat the texture vertically) to some height above the ground. A height above ground of 0 will place the node at ground level. A height above ground of 5 will place the node texture at heights 0, 1, 2, 3, 4, and 5 above the ground. 
 
