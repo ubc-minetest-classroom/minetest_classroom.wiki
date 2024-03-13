@@ -12,15 +12,23 @@ On the left panel, you will find all of the available classrooms and you have op
 
 ### Classroom Types
 
+#### Classroom 
+
 `Classroom` is the default classroom type, which is a classroom that is publicly available for any player to join. When you create a classroom with the type `classroom`, all players on the server will be able to see the classroom and join it from the Student Notebook tool.
 
+#### Spawn
+
 `Spawn` is a special type of classroom that defines the default classroom that a player joins when they first join the server. The spawn classroom is also the fall-back classroom that a player is moved to in case there is an error or in case the classroom that the player is currently in is moved, hidden or deleted by a teacher. A default spawn classroom is already created when you first start the Minetest Classroom game. When you create a classroom with the type `spawn`, the previous classroom that was defined as the spawn will be turned into a regular classroom of type `classroom`. The game always requires a spawn classroom to be defined and only one spawn classroom can be defined at any given time.
+
+#### Private
 
 `Private` is a classroom type that is not publicly available. Student players will not see private classrooms or join them, however, all other teacher players can see all private classrooms and join them. Private classrooms can be used to test or create draft worlds that you do not want students to view.
 
 ### Ground
 
 There are several modes for creating the type of ground that you want in the classroom. 
+
+#### Flat
 
 `Flat` will create a flat ground. With this option, you can also choose the textures for the nodes that you want to appear on the surface and also below the surface. Note that all nodes that are registered at the time the game was started are made available in the lists. The registered nodes are organized alphabetically by mod name. When you select a node from either list, a preview of the texture will appear to the right. The default node for the surface is `deafult:dirt_with_grass` and the default node for the fill is `default:dirt`.
 
@@ -29,6 +37,43 @@ There are several modes for creating the type of ground that you want in the cla
 You can also specify a fill depth. A fill depth of 0 will result in only the surface node texture being placed, the fill node texture is ignored. If you want a completely empty classroom, you can choose a fill depth of 0 and set the surface node texture to `air`.
 
 ![image](https://github.com/ubc-minetest-classroom/minetest_classroom/assets/61996662/e0533f32-e14d-4982-a05b-bc917c829f01)
+
+You can create a water world by setting both the ground surface and fill to `default:water_source`.
+
+![image](https://github.com/ubc-minetest-classroom/minetest_classroom/assets/61996662/daced56b-f374-45c9-9bc9-e1981d8cd81c)
+
+#### Random
+
+`Random` will create a random ground surface using perlin noise. You specify a random seed and a sea level value. The random seed is used to recreate the same random terrain again. The sea level value is used to add a water level to the classroom and the value corresponds to the number of nodes above the bottom of the classroom.
+
+![image](https://github.com/ubc-minetest-classroom/minetest_classroom/assets/61996662/691de0ab-4870-417c-a976-e2c10ab1e246)
+
+You can experiment with your desired sea level by raising or lowering the value while maintaining the seed value.
+
+![image](https://github.com/ubc-minetest-classroom/minetest_classroom/assets/61996662/f5a1d590-515a-4db4-8d99-8d9dab51d8e6)
+
+#### Schematic
+
+`Schematic` makes use of the Minetest World-Edit mod's ability to export groups of voxels as a schematic file (.mts). Schematics are one way that classrooms can be saved or exported from the game. If you have previously exported a classroom as a schematic, then you can load that schematic into a new classroom in your game with the `schematic` option. There are some example schematics that can be loaded and you can add others in the path `~[your_minetest_path_here]\games\minetest_classroom\mods\mc_worldmanager\maps`. Any schematic files that are in this directory when the game is started are made available from the `schematic` option drop down menu. Schematics provide an alternative way to manage and back up classroom data outside of the game. 
+
+Schematics also have a configuration file (.conf) with the same basename that contains some metadata used by Minetest Classroom in order to create the classroom correctly. For example, the configuration file below defines the classroom dimensions, name, and spawn location as well as the author and in this case map coordinate information that is used for real-world navigation of this particular digital twin of the University of British Columbia Malcolm Knapp Research Forest:
+
+```
+schematic_size_y = 250
+schematic_size_x = 514
+spawn_pos_z = 256.5
+spawn_pos_y = 2
+spawn_pos_x = 256.5
+schematic_size_z = 514
+name = mkrf_rgb
+format = old
+author = singleplayer
+utm_zone = 10N
+utm_easting = 533244
+utm_northing = 5464244
+```
+
+![image](https://github.com/ubc-minetest-classroom/minetest_classroom/assets/61996662/32b15628-fe57-4095-8140-3d860d9c1584)
 
 ### Decorator
 
