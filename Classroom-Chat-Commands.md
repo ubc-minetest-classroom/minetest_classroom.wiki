@@ -53,92 +53,26 @@ The following chat commands provide some limited information and functionality, 
 
 *  **How to use it:** `\classroom list` or `\classroom set 2 private`
 
-### 
-
-*  **What it does:** 
-
-*  **How to use it:** 
-
-### 
-
-*  **What it does:** 
-
-*  **How to use it:** 
-
-### 
-
-*  **What it does:** 
-
-*  **How to use it:** 
-
-### 
-
-*  **What it does:** 
-
-*  **How to use it:** 
-
-### 
-
-*  **What it does:** 
-
-*  **How to use it:** 
-
-
 `classroom delete <classroomID>`
 
 `classroom setspawn`
 
-*  What it does: 
-*  Example use: 
-
-
 `classroom tp [ID]`
-
-*  What it does: 
-*  Example use: 
 
 `classroom info [ID]`
 
-*  What it does: 
-*  Example use: 
-
 `classroom new [realm name]`
-
-
-*  What it does: 
-*  Example use: 
 
 `classroom schematic [list | save (ID) | load (schematic ID)]`
 
-*  What it does: 
-*  Example use: 
-
 `classroom setspawnrealm [ID]`
-
-*  What it does: 
-*  Example use: 
 
 `classroom delete [ID]`
 
-*  What it does: 
-*  Example use: 
-
 `classroom walls [ID]`
-
-*  What it does: 
-*  Example use: 
 
 `classroom list`
 
-*  What it does: 
-*  Example use: 
-
 `classroom define [name] [pos1X] [pos1Y] [pos1Z] [pos2X] [pos2Y] [pos2Z]`
 
-*  What it does: 
-*  Example use: 
-
 `classroom cleanup`
-
-*  What it does: 
-*  Example use: 
