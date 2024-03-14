@@ -8,8 +8,6 @@
 [![image](https://github.com/ubc-minetest-classroom/minetest_classroom/assets/61996662/843a403d-93d0-42d3-81b0-69d8ba123080)](#Help)
 [![image](https://github.com/ubc-minetest-classroom/minetest_classroom/assets/61996662/2802288f-6fc6-48cb-b788-ceae65ad4f93)](#Server)
 
-![image](https://github.com/ubc-minetest-classroom/minetest_classroom/assets/61996662/3217bb23-6a5d-4f96-be09-db4db4a359f8)
-
 # Classrooms
 
 ## What is a classroom?
@@ -159,7 +157,7 @@ Record a note for yourself in a classroom. Once recorded, you can teleport there
 
 ## Navigate digital twins
 
-If a classroom is created with a digital twin method like openstreetmap or using LiDAR, then the metadata for the classroom includes a reference coordinate that is used to display real-world coordinates for the classroom in real-time as the player moves around. The options for the types of coordinates to display are given by the buttons below the map. Classrooms can also have metadata to reference elevation, which can also be displayed.
+If a classroom is created with a digital twin method like openstreetmap or using LiDAR, then the metadata for the classroom includes a reference coordinate that is used to display real-world coordinates for the classroom in real-time as the player moves around. The options for the types of coordinates to display are given by the buttons below the map. Classrooms can also have metadata to reference elevation, which can also be displayed. The coordinates and/or elevation will be displayed in the bottom-left corner of the player's screen and the coordinates will change as the player moves around the classroom.
 
 ![image](https://github.com/ubc-minetest-classroom/minetest_classroom/assets/61996662/1249905b-7808-43e1-b1f4-f465169daea0)
 
