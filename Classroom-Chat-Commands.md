@@ -53,26 +53,26 @@ The following chat commands provide some limited information and functionality, 
 
 *  **How to use it:** `\classroom list` or `\classroom set 2 private`
 
-`classroom delete <classroomID>`
+### `classroom delete <classroomID>`
 
-`classroom setspawn`
+### `classroom setspawn`
 
-`classroom tp [ID]`
+### `classroom tp [ID]`
 
-`classroom info [ID]`
+### `classroom info [ID]`
 
-`classroom new [realm name]`
+### `classroom new [realm name]`
 
-`classroom schematic [list | save (ID) | load (schematic ID)]`
+### `classroom schematic [list | save (ID) | load (schematic ID)]`
 
-`classroom setspawnrealm [ID]`
+### `classroom setspawnrealm [ID]`
 
-`classroom delete [ID]`
+### `classroom delete [ID]`
 
-`classroom walls [ID]`
+### `classroom walls [ID]`
 
-`classroom list`
+### `classroom list`
 
-`classroom define [name] [pos1X] [pos1Y] [pos1Z] [pos2X] [pos2Y] [pos2Z]`
+### `classroom define [name] [pos1X] [pos1Y] [pos1Z] [pos2X] [pos2Y] [pos2Z]`
 
-`classroom cleanup`
+### `classroom cleanup`
